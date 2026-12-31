@@ -18,6 +18,6 @@ Daily tools: n8n, Claude Code, llama.cpp, Strata, PostgreSQL + pgvector, Docker.
 Based in Poland, **open to remote work**: [LinkedIn](https://www.linkedin.com/in/mateusz-polomski-ai) · [Credly](https://www.credly.com/users/mateusz-polomski)
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ch3sh1r3xx11/ch3sh1r3xx11/output/snake-dark.svg" />
-  <img alt="A snake eating my GitHub contributions" src="https://raw.githubusercontent.com/ch3sh1r3xx11/ch3sh1r3xx11/output/snake.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ch3sh1r3xx11/ch3sh1r3xx11/noks/noks-dark.svg" />
+  <img alt="Noks, a black cat, lights up my GitHub contributions" src="https://raw.githubusercontent.com/ch3sh1r3xx11/ch3sh1r3xx11/noks/noks-light.svg" />
 </picture>
