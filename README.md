@@ -7,7 +7,7 @@ Qwen 4 35B writes **59.5 tokens per second** here and gets **84.3%** on 140 MMLU
 
 ## What I build
 
-- **[aipoc-lab](https://aipoclab.creativeaidrivenpm.com/en)**: my one-person AI lab. Every morning it reads 29 sources and prepares a news digest in four languages.
+- **[aipoc-lab](https://aipoclab.creativeaidrivenpm.com/en)**: my one-person AI lab. Every morning it reads 31 sources and prepares a news digest in four languages.
 - **[fiszka](https://github.com/ch3sh1r3xx11/fiszka)**: a small neural network (401,396 weights) that sorts AI papers and news by topic, section and type. [Try the first version live](https://aipoclab.creativeaidrivenpm.com/en/fiszka).
 - **[cheshire-companion](https://github.com/ch3sh1r3xx11/cheshire-companion)**: a demon cat AI agent for the Windows desktop, with memory, vision and a command guard.
 - **[paos_workflow_00_11](https://github.com/ch3sh1r3xx11/paos_workflow_00_11)**: project files and a skill that keep AI agents in context between sessions (in Polish).
