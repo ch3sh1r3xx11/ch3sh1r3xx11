@@ -1,0 +1,28 @@
+name: noks
+on:
+  schedule:
+    - cron: "0 3 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  noks:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Draw the cat
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api graphql -f login="$GITHUB_REPOSITORY_OWNER" -f query='query($login:String!){user(login:$login){contributionsCollection{contributionCalendar{totalContributions weeks{contributionDays{contributionCount weekday}}}}}}' > calendar.json
+          python3 noks/build.py calendar.json dist
+      - name: Publish to the noks branch
+        run: |
+          cd dist
+          git init -q -b noks
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add .
+          git commit -qm "Update the cat"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" noks
